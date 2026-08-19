@@ -20,4 +20,30 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   });
+
+  // Menu mobile: abre/fecha o painel de navegação no cabeçalho
+  const header = document.querySelector(".header");
+  const navToggle = document.querySelector(".nav-toggle");
+
+  if (header && navToggle) {
+    const closeMenu = () => {
+      header.classList.remove("nav-open");
+      navToggle.setAttribute("aria-expanded", "false");
+    };
+
+    navToggle.addEventListener("click", () => {
+      const isOpen = header.classList.toggle("nav-open");
+      navToggle.setAttribute("aria-expanded", String(isOpen));
+    });
+
+    // Fecha o menu ao clicar em qualquer link de navegação
+    header.querySelectorAll("nav a, .header-button").forEach(link => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    // Fecha o menu com a tecla Esc
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeMenu();
+    });
+  }
 });
