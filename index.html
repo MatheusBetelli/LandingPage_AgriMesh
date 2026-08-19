@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agri Mesh - FATEC / FSNT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="header">
+      <a href="#inicio" aria-label="Agri Mesh - página inicial">
+        <!-- Componente Brand -->
+        <span class="brand-lockup">
+          <span class="brand-symbol" aria-hidden="true">
+            <i class="leaf leaf-one"></i>
+            <i class="leaf leaf-two"></i>
+            <i class="signal-dot"></i>
+          </span>
+          <span class="brand-name"><b>Agri</b> Mesh<small>FATEC / FSNT</small></span>
+        </span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <a href="#projeto">O projeto</a>
+        <a href="#objetivos">Objetivos</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a href="#etapas">Etapas</a>
+      </nav>
+      <a class="header-button" href="#resultado">Conheça o impacto <span>&rsaquo;</span></a>
+    </header>
+
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="overline">PROJETO DE PESQUISA APLICADA</p>
+        <h1><span>Agri Mesh</span><br />A FATEC como<br />campo inteligente.</h1>
+        <p class="hero-lead">Uma rede de sensores, comunicação de longo alcance e dados em nuvem para transformar o campus em um ambiente permanente de pesquisa e inovação.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projeto">Conheça o projeto <span>&rsaquo;</span></a>
+          <a class="text-link" href="#arquitetura">Veja como funciona <span>&darr;</span></a>
+        </div>
+      </div>
+      <div class="hero-scene" role="img" aria-label="Representação de sensores conectados em um campo inteligente">
+        <div class="hero-sun"></div>
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+        <div class="hill hill-back"></div>
+        <div class="hill hill-front"></div>
+        <div class="crop-lines"></div>
+        <div class="sensor sensor-one"><i></i><b></b><span>01</span></div>
+        <div class="sensor sensor-two"><i></i><b></b><span>02</span></div>
+        <div class="sensor sensor-three"><i></i><b></b><span>03</span></div>
+        <div class="radio radio-one"></div>
+        <div class="radio radio-two"></div>
+        <div class="scene-caption"><b>Rede ativa</b><span>LoRa &bull; 915 MHz</span></div>
+      </div>
+    </section>
+
+    <section class="quick-facts" aria-label="Informações principais do projeto">
+      <div><strong>20</strong><span>sensores de campo</span></div>
+      <div><strong>6</strong><span>meses de pesquisa</span></div>
+      <div><strong>4</strong><span>nós com energia solar</span></div>
+      <div><strong>1</strong><span>campus conectado</span></div>
+    </section>
+
+    <section class="about section" id="projeto">
+      <div class="section-label"><span></span>SOBRE O PROJETO</div>
+      <div class="about-copy">
+        <h2>Quando o campo não tem internet,<br /><em>a inovação encontra outro caminho.</em></h2>
+        <div class="two-columns">
+          <p>Em muitas propriedades rurais, a falta de sinal dificulta o monitoramento contínuo do ambiente. A Agri Mesh propõe uma rede de sensores que se comunica por rádio de longo alcance, sem depender de internet no campo.</p>
+          <p>Os dados seguem até um receptor e chegam à nuvem, onde podem ser armazenados, analisados e apresentados em um painel. O campus da FATEC passa a funcionar como um sistema ciberfísico em escala real.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="objectives section" id="objetivos">
+      <div class="section-heading centered">
+        <div class="section-label"><span></span>O QUE VAMOS FAZER</div>
+        <h2>Pesquisa que nasce no campus<br />e olha para o campo.</h2>
+        <p>Quatro frentes conectam tecnologia, experimentação e conhecimento aplicado.</p>
+      </div>
+      <div class="objective-grid">
+        <article>
+          <span class="card-number">01</span>
+          <h3>Implantar a rede de sensores</h3>
+          <p>Monitorar temperatura, umidade e nível em diferentes pontos do campus, conectando o ambiente físico à pesquisa digital.</p>
+          <i aria-hidden="true">&rarr;</i>
+        </article>
+        <article>
+          <span class="card-number">02</span>
+          <h3>Comparar redes em malha</h3>
+          <p>Avaliar Meshtastic e MeshCore em condições reais de alcance, confiabilidade e consumo de energia.</p>
+          <i aria-hidden="true">&rarr;</i>
+        </article>
+        <article>
+          <span class="card-number">03</span>
+          <h3>Levar os dados à nuvem</h3>
+          <p>Construir um fluxo contínuo de dados com MQTT, armazenamento organizado e painel de visualização.</p>
+          <i aria-hidden="true">&rarr;</i>
+        </article>
+        <article>
+          <span class="card-number">04</span>
+          <h3>Criar um laboratório vivo</h3>
+          <p>Deixar no campus uma infraestrutura permanente para pesquisas, experimentos e projetos futuros.</p>
+          <i aria-hidden="true">&rarr;</i>
+        </article>
+      </div>
+    </section>
+
+    <section class="architecture" id="arquitetura">
+      <div class="architecture-copy">
+        <div class="section-label light"><span></span>COMO FUNCIONA</div>
+        <h2>Do sensor<br />à decisão.</h2>
+        <p>Cada camada recebe, transporta ou transforma a informação até que o dado coletado no campus possa apoiar novas análises.</p>
+      </div>
+      <div class="architecture-flow">
+        <div class="flow-step">
+          <span>01</span>
+          <div class="flow-icon"><i></i></div>
+          <div><h3>Sensores</h3><p>Temperatura, umidade e nível</p></div>
+          <b aria-hidden="true">&rsaquo;</b>
+        </div>
+        <div class="flow-step">
+          <span>02</span>
+          <div class="flow-icon"><i></i></div>
+          <div><h3>Rede LoRa</h3><p>Conexão central ou em malha</p></div>
+          <b aria-hidden="true">&rsaquo;</b>
+        </div>
+        <div class="flow-step">
+          <span>03</span>
+          <div class="flow-icon"><i></i></div>
+          <div><h3>Receptor</h3><p>Entrada segura dos dados</p></div>
+          <b aria-hidden="true">&rsaquo;</b>
+        </div>
+        <div class="flow-step">
+          <span>04</span>
+          <div class="flow-icon"><i></i></div>
+          <div><h3>Nuvem</h3><p>Armazenamento e organização</p></div>
+          <b aria-hidden="true">&rsaquo;</b>
+        </div>
+        <div class="flow-step">
+          <span>05</span>
+          <div class="flow-icon"><i></i></div>
+          <div><h3>Painel</h3><p>Visualização e apoio à decisão</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="technologies section" id="tecnologias">
+      <div class="tech-intro">
+        <div class="section-label"><span></span>TECNOLOGIAS</div>
+        <h2>Três camadas.<br /><em>Uma visão integrada.</em></h2>
+        <p>A Agri Mesh reúne conectividade rural, redes distribuídas e computação em nuvem em uma única infraestrutura de pesquisa.</p>
+      </div>
+      <div class="tech-list">
+        <article>
+          <span>LoRa</span>
+          <div><h3>Comunicação de longo alcance</h3><p>Rádio de baixo consumo capaz de transmitir dados a quilômetros de distância, sem depender de internet ou telefonia celular no campo.</p></div>
+        </article>
+        <article>
+          <span>Mesh</span>
+          <div><h3>Rede que coopera</h3><p>Cada ponto pode retransmitir mensagens, ampliando a cobertura e mantendo a comunicação distribuída entre os nós.</p></div>
+        </article>
+        <article>
+          <span>Cloud</span>
+          <div><h3>Dados organizados na nuvem</h3><p>As informações coletadas chegam a um ambiente preparado para armazenamento, análise e visualização.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="comparison">
+      <div class="comparison-visual">
+        <div class="mesh-node mesh-a"><span>M</span></div>
+        <div class="mesh-node mesh-b"><span>M</span></div>
+        <div class="mesh-node mesh-c"><span>M</span></div>
+        <i class="mesh-link link-a"></i>
+        <i class="mesh-link link-b"></i>
+        <i class="mesh-link link-c"></i>
+      </div>
+      <div class="comparison-copy">
+        <div class="section-label"><span></span>COMPARAÇÃO EM CAMPO</div>
+        <h2>Meshtastic<br /><em>e MeshCore</em></h2>
+        <p>As duas soluções serão observadas lado a lado em condições reais. A pesquisa vai comparar o comportamento de cada rede e produzir evidências para futuras aplicações em agricultura digital.</p>
+        <div class="comparison-tags">
+          <span>Alcance</span>
+          <span>Confiabilidade</span>
+          <span>Energia</span>
+          <span>Antenas direcionais</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline section" id="etapas">
+      <div class="section-heading">
+        <div class="section-label"><span></span>ETAPAS DO PROJETO</div>
+        <h2>Da preparação<br />à validação final.</h2>
+      </div>
+      <div class="timeline-grid">
+        <article><span>01</span><h3>Preparação</h3><p>Planejamento técnico e configuração do ambiente em nuvem.</p></article>
+        <article><span>02</span><h3>Montagem</h3><p>Construção dos sensores e configuração das redes.</p></article>
+        <article><span>03</span><h3>Integração</h3><p>Envio dos primeiros dados e início dos testes no campus.</p></article>
+        <article><span>04</span><h3>Ensaios</h3><p>Testes de alcance, antenas e consumo de energia.</p></article>
+        <article><span>05</span><h3>Visualização</h3><p>Organização dos dados e construção do painel.</p></article>
+        <article><span>06</span><h3>Validação</h3><p>Análise dos resultados e consolidação da pesquisa.</p></article>
+      </div>
+    </section>
+
+    <section class="result" id="resultado">
+      <div class="result-copy">
+        <div class="section-label light"><span></span>RESULTADO ESPERADO</div>
+        <h2>Uma infraestrutura que permanece.</h2>
+        <p>Ao final, a rede de sensores e o fluxo de dados em nuvem estarão implantados no campus da FSNT. Mais do que concluir um experimento, a Agri Mesh deixará uma base disponível para novas pesquisas, cursos e projetos de agricultura digital.</p>
+        <div class="result-points">
+          <span>Infraestrutura IoT permanente</span>
+          <span>Dados reais para novas pesquisas</span>
+          <span>Conhecimento científico aplicado</span>
+        </div>
+      </div>
+      <div class="result-quote">
+        <span>“</span>
+        <p>Transformar o campus em um campo inteligente é criar um lugar onde tecnologia, educação e agricultura evoluem juntas.</p>
+        <small>AGRI MESH &bull; FATEC POMPEIA</small>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div>
+        <p>PROJETO DE PESQUISA APLICADA</p>
+        <h2>Agri Mesh</h2>
+        <span>Conectando o campo ao conhecimento.</span>
+      </div>
+      <a class="button button-primary" href="#inicio">Voltar ao início <span>&uarr;</span></a>
+    </section>
+
+    <footer>
+      <!-- Componente Brand -->
+      <span class="brand-lockup">
+        <span class="brand-symbol" aria-hidden="true">
+          <i class="leaf leaf-one"></i>
+          <i class="leaf leaf-two"></i>
+          <i class="signal-dot"></i>
+        </span>
+        <span class="brand-name"><b>Agri</b> Mesh<small>FATEC / FSNT</small></span>
+      </span>
+      <p>Projeto de pesquisa aplicada para transformar a FATEC Pompeia em um campo inteligente.</p>
+      <div><b>FATEC / FSNT</b><span>Pompeia - SP</span></div>
+    </footer>
+  </main>
+  
+  <script src="script.js"></script>
+</body>
+</html>
